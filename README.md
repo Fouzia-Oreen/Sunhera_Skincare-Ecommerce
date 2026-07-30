@@ -1,53 +1,53 @@
 <div align="center">
 
-<!-- <p align="center">
-  <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1/pictoria-logo.png" alt="Pictoria AI Logo" height="90">
-</p> -->
+<p align="center">
+  <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1785430260/Sunera-logo_gxnj0z.png" alt="Sunera Logo" height="20">
+</p>
 
-# Sunhera
+# Sunera
 
-### Premium Jewellery eCommerce Platform
+### Premium Jewelry eCommerce Platform
 
-A sophisticated luxury jewellery eCommerce platform designed around timeless craftsmanship, premium product discovery, personalized shopping, and an elegant digital experience.
+A sophisticated luxury jewelry eCommerce platform designed around timeless craftsmanship, premium product discovery, personalized shopping, and an elegant digital experience.
 
 <br />
 
-![Next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js)
+![Sunera](https://res.cloudinary.com/fouziaoreen/image/upload/v1785430282/sunera-thumbnail_ftszeb.png)
 
 </div>
 
 ---
 
-# 💎 About Sunhera
+# 💎 About Sunera
 
-**Sunhera** is a premium jewellery eCommerce platform built to deliver an elegant, immersive, and highly personalized online shopping experience.
+**Sunera** is a premium jewelry eCommerce platform built to deliver an elegant, immersive, and highly personalized online shopping experience.
 
-The platform allows customers to discover curated jewellery collections, explore detailed product craftsmanship, personalize selected pieces, save their favourite products, purchase securely, and track their orders from a beautifully designed customer dashboard.
+The platform allows customers to discover curated jewelry collections, explore detailed product craftsmanship, personalize selected pieces, save their favourite products, purchase securely, and track their orders from a beautifully designed customer dashboard.
 
-Sunhera combines:
+Sunera combines:
 
 - Luxury eCommerce
 - Editorial product storytelling
-- Personalized jewellery discovery
+- Personalized jewelry discovery
 - Product customization
 - Secure online payments
 - Customer accounts
 - Wishlist & favorites
 - Reviews & ratings
 - Gift experiences
-- Jewellery concierge services
+- Jewelry concierge services
 - Advanced admin management
 - Business analytics
 
-The goal is to create a digital experience that feels closer to visiting a premium jewellery boutique than using a traditional online store.
+The goal is to create a digital experience that feels closer to visiting a premium jewelry boutique than using a traditional online store.
 
 ---
 
 # ✨ Core Features
 
-## 💎 Premium Jewellery Storefront
+## 💎 Premium Jewelry Storefront
 
-Sunhera provides a luxury-focused storefront designed around visual storytelling and premium product presentation.
+Sunera provides a luxury-focused storefront designed around visual storytelling and premium product presentation.
 
 ### Storefront Features
 
@@ -56,7 +56,7 @@ Sunhera provides a luxury-focused storefront designed around visual storytelling
 - Featured collections
 - New arrivals
 - Best sellers
-- Trending jewellery
+- Trending jewelry
 - Exclusive collections
 - Seasonal collections
 - Limited edition collections
@@ -67,15 +67,15 @@ Sunhera provides a luxury-focused storefront designed around visual storytelling
 - Curated product sections
 - Brand storytelling sections
 - Craftsmanship showcase
-- Jewellery care guides
+- Jewelry care guides
 
 ---
 
-## 💍 Jewellery Catalog
+## 💍 Jewelry Catalog
 
-Customers can explore jewellery through multiple categories and collections.
+Customers can explore jewelry through multiple categories and collections.
 
-### Jewellery Categories
+### Jewelry Categories
 
 - Rings
 - Engagement Rings
@@ -91,10 +91,10 @@ Customers can explore jewellery through multiple categories and collections.
 - Bangles
 - Charms
 - Brooches
-- Jewellery Sets
-- Bridal Jewellery
-- Men's Jewellery
-- Personalized Jewellery
+- Jewelry Sets
+- Bridal Jewelry
+- Men's Jewelry
+- Personalized Jewelry
 
 ### Discovery Filters
 
@@ -117,7 +117,7 @@ Customers can explore jewellery through multiple categories and collections.
 
 ## 📦 Premium Product Experience
 
-Each jewellery product has a highly detailed product page designed to communicate quality and craftsmanship.
+Each jewelry product has a highly detailed product page designed to communicate quality and craftsmanship.
 
 ### Product Details
 
@@ -146,7 +146,7 @@ Each jewellery product has a highly detailed product page designed to communicat
 
 ---
 
-## 💎 Jewellery Personalization
+## 💎 Jewelry Personalization
 
 Selected products can be customized before purchase.
 
@@ -163,19 +163,19 @@ Selected products can be customized before purchase.
 - Personalized message
 - Gift wrapping
 - Gift note
-- Custom jewellery request
+- Custom jewelry request
 
 ---
 
-## 🔍 Advanced Jewellery Discovery
+## 🔍 Advanced Jewelry Discovery
 
-Sunhera makes it easy to discover products based on customer preferences.
+Sunera makes it easy to discover products based on customer preferences.
 
 ### Search
 
 - Global product search
 - Search suggestions
-- Search by jewellery type
+- Search by jewelry type
 - Search by collection
 - Search by gemstone
 - Search by metal
@@ -203,7 +203,7 @@ Collection
 
 ## ❤️ Wishlist & Favorites
 
-Customers can save jewellery for later.
+Customers can save jewelry for later.
 
 ### Wishlist Features
 
@@ -221,7 +221,7 @@ Customers can save jewellery for later.
 
 ## 🛒 Shopping Cart
 
-A powerful shopping cart supporting personalized jewellery purchases.
+A powerful shopping cart supporting personalized jewelry purchases.
 
 ### Cart Features
 
@@ -242,7 +242,7 @@ A powerful shopping cart supporting personalized jewellery purchases.
 
 ## 💳 Secure Checkout
 
-Sunhera provides a secure and streamlined checkout experience.
+Sunera provides a secure and streamlined checkout experience.
 
 ### Payment Features
 
@@ -320,7 +320,7 @@ Delivered
 
 ## 🎁 Luxury Gifting
 
-Sunhera provides a dedicated gifting experience for premium jewellery.
+Sunera provides a dedicated gifting experience for premium jewelry.
 
 ### Gift Features
 
@@ -339,17 +339,17 @@ Sunhera provides a dedicated gifting experience for premium jewellery.
 
 ---
 
-## 💌 Jewellery Concierge
+## 💌 Jewelry Concierge
 
 A premium concierge experience for customers who need personalized assistance.
 
 ### Concierge Features
 
-- Jewellery consultation
+- Jewelry consultation
 - Book a consultation
 - Product assistance
 - Style consultation
-- Custom jewellery requests
+- Custom jewelry requests
 - Gift consultation
 - Order assistance
 - Personalized recommendations
@@ -375,7 +375,7 @@ Confirmation
 
 ## ⭐ Reviews & Ratings
 
-Customers can share their experience with jewellery products.
+Customers can share their experience with jewelry products.
 
 ### Review Features
 
@@ -413,7 +413,7 @@ Every customer receives a personalized account dashboard.
 
 ## 🔐 Authentication & Authorization
 
-Sunhera uses secure authentication and role-based authorization.
+Sunera uses secure authentication and role-based authorization.
 
 ### Authentication
 
@@ -460,7 +460,7 @@ A flexible promotional system for marketing campaigns.
 
 ## 📊 Admin Dashboard
 
-A complete management dashboard for operating the jewellery store.
+A complete management dashboard for operating the jewelry store.
 
 ### Admin Modules
 
@@ -486,7 +486,7 @@ Settings
 
 ## 📦 Product Management
 
-Admins can manage the complete jewellery catalog.
+Admins can manage the complete jewelry catalog.
 
 ### Product Management
 
@@ -511,7 +511,7 @@ Admins can manage the complete jewellery catalog.
 
 ## 📊 Inventory Management
 
-Track jewellery inventory and product availability.
+Track jewelry inventory and product availability.
 
 ### Inventory Features
 
@@ -548,7 +548,7 @@ Admins can manage customers from a centralized dashboard.
 
 ## 📈 Business Analytics
 
-Sunhera includes analytics to understand business performance.
+Sunera includes analytics to understand business performance.
 
 ### Revenue Analytics
 
@@ -570,7 +570,7 @@ Sunhera includes analytics to understand business performance.
 
 ### Product Analytics
 
-- Best-selling jewellery
+- Best-selling jewelry
 - Most viewed products
 - Most wishlisted products
 - Product conversion
@@ -590,7 +590,7 @@ Sunhera includes analytics to understand business performance.
 
 ## 📱 Responsive Experience
 
-Sunhera is designed to provide a premium experience across all devices.
+Sunera is designed to provide a premium experience across all devices.
 
 ### Responsive Features
 
@@ -735,9 +735,9 @@ API_URL=
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/sunhera.git
+git clone https://github.com/yourusername/sunera.git
 
-cd sunhera
+cd sunera
 ```
 
 ## 2. Install Dependencies
@@ -794,7 +794,7 @@ npm run dev
 
 # 🌎 Production Considerations
 
-Sunhera is structured with production scalability in mind.
+Sunera is structured with production scalability in mind.
 
 ### Production Improvements
 
@@ -816,9 +816,9 @@ Sunhera is structured with production scalability in mind.
 
 # 🔮 Future Improvements
 
-### 🤖 AI Jewellery Stylist
+### 🤖 AI Jewelry Stylist
 
-Allow customers to describe their style, occasion, budget, and preferences and receive personalized jewellery recommendations.
+Allow customers to describe their style, occasion, budget, and preferences and receive personalized jewelry recommendations.
 
 ### 📸 Virtual Try-On
 
@@ -830,9 +830,9 @@ Use computer vision and AR to allow customers to virtually try:
 - Bracelets
 - Sunglasses
 
-### 💎 AI Jewellery Designer
+### 💎 AI Jewelry Designer
 
-Generate personalized jewellery concepts based on:
+Generate personalized jewelry concepts based on:
 
 ```text
 Style
@@ -843,9 +843,9 @@ Occasion
 Design Preferences
 ```
 
-### AR Jewellery Experience
+### AR Jewelry Experience
 
-Allow customers to visualize jewellery in real-world environments using augmented reality.
+Allow customers to visualize jewelry in real-world environments using augmented reality.
 
 ### 🌍 Global Commerce
 
@@ -859,7 +859,7 @@ Allow customers to visualize jewellery in real-world environments using augmente
 
 Native iOS and Android applications for customers and administrators.
 
-### 💳 Jewellery Financing
+### 💳 Jewelry Financing
 
 - Installment payments
 - Financing options
@@ -889,9 +889,9 @@ This project is created for educational and portfolio purposes.
 
 <div align="center">
 
-### ✨ Sunhera
+### ✨ Sunera
 
-**Timeless Jewellery. Modern Experience.**
+**Timeless Jewelry. Modern Experience.**
 
 Built with ❤️ using modern full-stack technologies.
 
